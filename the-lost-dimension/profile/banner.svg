@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="Tharani Dharan, architect of digital ideas">
+<style>.s{font-family:Georgia,serif;fill:#eee7d8}.f{animation:f 7s ease-in-out infinite alternate}.n{animation:n 2.5s ease-out both}@keyframes f{to{transform:translateY(-18px)}}@keyframes n{from{opacity:0;transform:translateY(20px)}}</style>
+<rect width="1200" height="400" fill="#050505"/><path d="M890 0H960L1080 400H770Z" fill="#eee7d8" opacity=".05"/>
+<g class="f" fill="#25241f" stroke="#a88d57"><path d="M850 130h38v190h-38zM900 80h38v260h-38zM950 55h38v300h-38zM1000 110h38v220h-38z"/><ellipse cx="944" cy="210" rx="170" ry="38" fill="none"/></g>
+<g class="n"><text class="s" x="70" y="180" font-size="68" letter-spacing="6">THARANI DHARAN</text><text class="s" x="72" y="230" font-size="26" style="fill:#a88d57">Architect of digital ideas</text><text class="s" x="72" y="272" font-size="17" letter-spacing="5">AI / GENAI / FULL STACK</text></g></svg>
